@@ -20,6 +20,7 @@ Then I stick around, because **keeping an idea alive** is the other half of the 
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./readme/heading-projects-dark.svg" /><img alt="Projects" src="./readme/heading-projects-light.svg" /></picture></h2>
 
+- [My portfolio, with me living in it](https://mohamedyasser27.github.io/work/this-portfolio/)
 - [Yanabea, an animated marketing site](https://mohamedyasser27.github.io/work/yanabea/)
 - [OS Store, a laptop parts shop](https://mohamedyasser27.github.io/work/os-store/)
 
@@ -50,4 +51,4 @@ Then I stick around, because **keeping an idea alive** is the other half of the 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./readme/campfire-dark.svg" /><img alt="Pixel character sitting by a campfire" src="./readme/campfire-light.svg" /></picture>
 
-Have a role in mind, or a question about my work? [Send me an email](mailto:mohamed.yasser2725@gmail.com).
+Have a role in mind, or a question about my work? [Message me on LinkedIn](https://www.linkedin.com/in/mohamedyasser27/).
